@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17251e">
+    <link rel="icon" href="data:,">
+    <title>Primo-sim | A little town, one turn at a time</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Primo-sim home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>PRIMO<span class="brand-light">-SIM</span></span>
+      </a>
+      <p class="topbar-note">A LITTLE TOWN, ONE TURN AT A TIME</p>
+      <div class="season"><span class="season-dot"></span> EARLY SUMMER</div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">YOUR TOWN · DAY <span id="day-count">1</span></p>
+          <h1>Make a place<br><em>to call home.</em></h1>
+          <p class="intro-copy">A few people, a patch of land, and the things they make together.</p>
+        </div>
+        <button id="advance-turn" class="advance-button" type="button">
+          <span>End day</span><span class="button-arrow" aria-hidden="true">→</span>
+        </button>
+      </section>
+
+      <section class="town-layout" aria-label="Town simulator">
+        <div class="town-main">
+          <section class="panel map-panel" aria-labelledby="map-heading">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">THE SETTLEMENT</p>
+                <h2 id="map-heading">Town map <span class="heading-detail">· 10 × 7</span></h2>
+              </div>
+              <span class="map-key"><span class="key-square"></span> Your land</span>
+            </div>
+            <div id="town-map" class="town-map" role="grid" aria-label="Town map, 10 columns by 7 rows"></div>
+            <p id="map-hint" class="map-hint" aria-live="polite">Choose a building below, then select an empty tile to place it.</p>
+          </section>
+
+          <section class="panel build-panel" aria-labelledby="build-heading">
+            <div class="section-heading compact-heading">
+              <div>
+                <p class="eyebrow">GROW YOUR TOWN</p>
+                <h2 id="build-heading">Build something</h2>
+              </div>
+            </div>
+            <div id="building-options" class="building-options"></div>
+          </section>
+
+          <section class="panel log-panel" aria-labelledby="log-heading">
+            <div class="section-heading compact-heading">
+              <div>
+                <p class="eyebrow">THE TOWN CHRONICLE</p>
+                <h2 id="log-heading">Recent days</h2>
+              </div>
+            </div>
+            <ol id="town-log" class="town-log" aria-live="polite"></ol>
+          </section>
+        </div>
+
+        <aside class="town-aside">
+          <section class="panel resources-panel" aria-labelledby="resources-heading">
+            <div class="section-heading compact-heading">
+              <div>
+                <p class="eyebrow">WHAT WE HAVE</p>
+                <h2 id="resources-heading">Stockpiles</h2>
+              </div>
+            </div>
+            <div id="stockpiles" class="stockpiles"></div>
+            <p class="panel-footnote">Goods are made here by your working residents.</p>
+          </section>
+
+          <section class="panel people-panel" aria-labelledby="people-heading">
+            <div class="section-heading compact-heading">
+              <div>
+                <p class="eyebrow">THE PEOPLE</p>
+                <h2 id="people-heading">Neighbors <span id="people-count" class="count-pill">0</span></h2>
+              </div>
+            </div>
+            <ul id="people-list" class="people-list"></ul>
+          </section>
+
+          <section class="panel buildings-panel" aria-labelledby="buildings-heading">
+            <div class="section-heading compact-heading">
+              <div>
+                <p class="eyebrow">THE WORKPLACES</p>
+                <h2 id="buildings-heading">Buildings <span id="buildings-count" class="count-pill">0</span></h2>
+              </div>
+            </div>
+            <div id="building-list" class="building-list"></div>
+          </section>
+        </aside>
+      </section>
+      <footer class="page-footer">Small beginnings make good stories.</footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
